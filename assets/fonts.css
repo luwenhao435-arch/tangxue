@@ -1,0 +1,22 @@
+/* 本地自带字体：不依赖 Google Fonts，国内可秒开 */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./fonts/playfair-display.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./fonts/playfair-display-italic.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  src: url('./fonts/noto-serif-sc.woff2') format('woff2');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}

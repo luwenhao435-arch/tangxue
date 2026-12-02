@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>送给汤雪，Merry Christmas</title>
+    <!-- Tailwind CSS is bundled locally via @tailwindcss/vite; MediaPipe scripts load on-demand -->
+    <link rel="stylesheet" href="./assets/fonts.css">
+    <style>
+      /* 粉紫主题：覆盖打包 CSS 里的暖金色系变量（未分层样式优先于 @layer theme） */
+      :root {
+        --color-amber-200: #f6c9ff;
+        --color-amber-300: #e7a4ff;
+        --color-amber-400: #d98cff;
+        --color-amber-900: #3a1f52;
+        --color-yellow-300: #f3b6ff;
+        --color-red-300: #ff9ede;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: #0a0714;
+        font-family: 'Noto Serif SC', 'Playfair Display', serif;
+      }
+      canvas {
+        touch-action: none;
+      }
+      .font-display {
+        font-family: 'Playfair Display', 'Noto Serif SC', serif;
+      }
+      .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: rgba(255,255,255,0.03); }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,217,138,0.35); border-radius: 2px; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      .shimmer { animation: shimmer 3s ease-in-out infinite; }
+      @keyframes snowfall-gradient {
+        0% { background-position: 0% 0%; }
+        100% { background-position: 0% 200%; }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CZPyPNXc.js?v=3"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BeE7YxDE.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
